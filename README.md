@@ -10,15 +10,15 @@ Prerequisites:
 Made as a unified Hub for all your extra sensor needs. No need to start up a convoluted stack of a program to expose the feed, one to capture it and one to send that over to VRC. Everything comes in one complete package. Made for Performance and Stability.
 
 Roadmap:
-[x] Face Camera access
-[x] Stream Face Camera over MJPEG Server to an external Program
-[ ] Eye Tracking Camera Access
-[ ] Gaze Calibration (the native application for Omnicept is broken since WMR is no longer supported)
-[ ] PPG Sensor streamable over OSC
-[ ] Eliminate the use of the Omnicept Runtime
-[ ] if possible expose the Feeds as USB Devices (user preference)
-[ ] implement support for custom Face Tracking model
-[ ] implement support for custom Eye Tracking model
+- [x] Face Camera access
+- [x] Stream Face Camera over MJPEG Server to an external Program
+- [ ] Eye Tracking Camera Access
+- [ ] Gaze Calibration (the native application for Omnicept is broken since WMR is no longer supported)
+- [ ] PPG Sensor streamable over OSC
+- [ ] Eliminate the use of the Omnicept Runtime
+- [ ] if possible expose the Feeds as USB Devices (user preference)
+- [ ] implement support for custom Face Tracking model
+- [ ] implement support for custom Eye Tracking model
 
 # Supported Devices
 Initially developed just as a replacement for the Omnicept Runtime, or a more robust way to access sensor data without being a developer.
