@@ -11,11 +11,10 @@ Made as a unified Hub for all your extra sensor needs. No need to start up a con
 
 Roadmap:
 - [x] Face Camera access
-- [x] Stream Face Camera over MJPEG Server to an external Program
-- [x] Eye Tracking Camera Access
+- [x] Eye Camera Access
 - [ ] Gaze Calibration (this serves no purpose anymore since Mbuccia has patched the ETCal)
 - [ ] PPG Sensor streamable over OSC
-- [ ] Eliminate the use of the Omnicept Runtime
+- [x] Eliminate the use of the Omnicept Runtime
 - [ ] if possible expose the Feeds as USB Devices (user preference)
 - [ ] implement support for custom Face Tracking model
 - [ ] implement support for custom Eye Tracking model
@@ -23,8 +22,6 @@ Roadmap:
 # Supported Devices
 Initially developed just as a replacement for the Omnicept Runtime, or a more robust way to access sensor data without being a developer.
 It is in consideration if other headsets can or will be supported. It is highly likely that Headsets with the same Eye Setup (VR4) can be supported.
-
-Thats all for now folks.
 
 > [!WARNING]
 > This software is free and does not attempt to make a profit. \
